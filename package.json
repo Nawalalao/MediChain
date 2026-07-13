@@ -1,0 +1,13 @@
+{
+  "name": "medichain-africa",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "medichain-mobile",
+    "shared-core"
+  ],
+  "scripts": {
+    "mobile": "yarn workspace medichain-mobile",
+    "core": "yarn workspace shared-core"
+  }
+}

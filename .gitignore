@@ -1,0 +1,126 @@
+# ============================================
+# Dépendances
+# ============================================
+node_modules/
+medichain-mobile/node_modules/
+shared-core/node_modules/
+.pnp/
+.pnp.js
+.yarn/cache/
+.yarn/unplugged/
+
+# ============================================
+# React Native / Expo
+# ============================================
+.expo/
+.expo-shared/
+medichain-mobile/android/.gradle/
+medichain-mobile/android/build/
+medichain-mobile/android/app/build/
+medichain-mobile/android/local.properties
+medichain-mobile/ios/build/
+medichain-mobile/ios/Pods/
+medichain-mobile/ios/*.xcworkspace
+!medichain-mobile/ios/*.xcworkspace/contents.xcworkspacedata
+*.jsbundle
+
+# ============================================
+# SECRETS & CRYPTO — CRITIQUE pour un projet de santé
+# Ne JAMAIS committer de clés, même de test/dev
+# ============================================
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.p12
+*.keystore
+!debug.keystore
+medichain-mobile/src/crypto/**/*.secret
+**/private-keys/
+**/*curve25519*private*
+secrets/
+credentials/
+
+# ============================================
+# Modèles Edge AI (fichiers lourds, ne pas versionner)
+# À gérer via Git LFS ou stockage objet séparé
+# ============================================
+medichain-mobile/src/ai/models/*.onnx
+medichain-mobile/src/ai/models/*.tflite
+medichain-mobile/src/ai/models/*.pt
+medichain-mobile/src/ai/models/*.bin
+*.whisper
+
+# ============================================
+# Données locales de développement
+# Bases SQLite/WatermelonDB de test contenant potentiellement
+# des données patients simulées — jamais dans le dépôt
+# ============================================
+*.sqlite
+*.sqlite3
+*.db
+**/watermelondb-test/
+dev-data/
+
+# ============================================
+# Backend Go
+# ============================================
+medichain-backend/bin/
+medichain-backend/vendor/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+
+# ============================================
+# Backend Python / FastAPI
+# ============================================
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# ============================================
+# Blockchain (Hardhat/Polygon ou Fabric)
+# ============================================
+artifacts/
+cache/
+typechain/
+typechain-types/
+.chaindata/
+
+# ============================================
+# Build & outputs
+# ============================================
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# ============================================
+# Logs
+# ============================================
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# ============================================
+# OS / IDE
+# ============================================
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# ============================================
+# Tests
+# ============================================
+coverage/
